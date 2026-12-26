@@ -1,0 +1,16 @@
+{
+  "name": "grain73454",
+  "main": "worker.js",
+  "compatibility_date": "2026-03-01",
+  "workers_dev": true,
+  "vars": {
+    "PARTNER": "http://localhost:8787"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "grain73454",
+      "database_id": "7261b5a7-fd58-42e4-a9fa-89c7e674cd01"
+    }
+  ]
+}

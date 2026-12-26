@@ -1,0 +1,2 @@
+CREATE TABLE products(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT NOT NULL,price INTEGER NOT NULL);
+INSERT INTO products(name,price) VALUES ('Kodak Gold 200',49),('Ilford HP5 Plus',45),('Portra 400',89),('Fomapan 100',29);
